@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#172e39">
   <title>Limburg Konser · Repertuvar</title>
-  <link rel="stylesheet" href="sahne.css">
+  <link rel="stylesheet" href="sahne.css?v=karaoke1">
 </head>
 <body>
   <header class="top">
@@ -31,6 +31,11 @@
             <button type="button" id="stopTrack">Durdur</button>
             <button type="button" id="forwardTrack" aria-label="10 saniye ileri sar">10 sn ileri</button>
           </div>
+          <div id="karaokeActions" hidden>
+            <button type="button" id="karaokeListen" class="primary">Karaoke oynat</button>
+            <button type="button" id="karaokeEdit">Karaoke edit modu</button>
+            <small id="karaokeState" role="status"></small>
+          </div>
         </section>
         <div class="section-label" id="state"></div>
         <h2 id="title"></h2><p id="version"></p><div id="metadata"></div>
@@ -44,6 +49,30 @@
   </main>
   <dialog id="dialog"><form id="form"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" type="button" aria-label="Kapat">Kapat</button></div><div id="fields"></div><footer><button id="save" class="primary">Kaydet</button></footer></form></dialog>
   <p role="status" id="toast" hidden></p>
+  <dialog id="karaokeRoom" aria-labelledby="karaokeHeading">
+    <div class="karaoke-layout">
+      <header class="karaoke-bar">
+        <div><small id="karaokeMode"></small><h2 id="karaokeHeading"></h2></div>
+        <div class="transport"><button id="karaokeFull" hidden>Tam ekran</button><button id="karaokeClose">Çık</button></div>
+      </header>
+      <div id="karaokeLines" aria-label="Zamanlanacak sözler" hidden></div>
+      <div id="karaokeScreen" hidden><div id="karaokeNow"></div><div id="karaokeNext"></div></div>
+      <div class="karaoke-desk">
+        <audio id="karaokeAudio" aria-label="Karaoke kaydı" controls preload="metadata"></audio>
+        <div id="karaokeTools" hidden>
+          <div class="transport"><button id="karaokeUndo">Geri al</button><button id="karaokeClear">Baştan işaretle</button><button class="primary" id="karaokeSave">Kaydet</button></div>
+        </div>
+        <div id="karaokePublish" hidden>
+          <label for="karaokeToken">GitHub yayın anahtarı</label>
+          <input id="karaokeToken" type="password" autocomplete="off" spellcheck="false">
+          <small><a target="_blank" rel="noopener noreferrer" href="https://github.com/settings/personal-access-tokens/new?name=Limburg+Konser+karaoke&amp;contents=write">Anahtar oluştur</a> · Yalnızca limburg-konser deposunu seç. Contents izni Read and write olmalı.</small>
+          <div class="transport"><button class="primary" id="karaokeSend">Herkese yayımla</button><button id="karaokePreview">Önizle</button><button id="karaokeShare">Oynatma linkini kopyala</button></div>
+          <button id="karaokeUseLatest" hidden>Ortak sürümden düzenlemeye başla</button>
+        </div>
+        <span id="karaokeMessage" role="status"></span>
+      </div>
+    </div>
+  </dialog>
   <script type="application/json" id="catalog">[
   {
     "id": "iki-keklik",
@@ -1810,6 +1839,7 @@
   }
 ]
 </script>
-  <script src="repertuvar.js"></script>
+  <script src="karaoke.js"></script>
+  <script src="repertuvar.js?v=karaoke1"></script>
 </body>
 </html>

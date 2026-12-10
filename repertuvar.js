@@ -71,7 +71,9 @@ function choose(id) {
   byId("list").querySelector('[aria-current=true]')?.scrollIntoView({block:"nearest"});
 }
 const audioPlayer = byId("backingAudio");
+const karaoke = createKaraoke();
 function showBackingTrack(song) {
+  karaoke.select(song);
   const src = song?.sesDosyasi;
   byId("backingTrack").hidden = !src;
   if (src) byId("trackLabel").textContent = song.eslikAdi || "Şarkı eşliği";
@@ -250,7 +252,7 @@ for (const [id,delta] of [["smaller",-.2],["larger",.2]]) byId(id).onclick=()=>{
   document.documentElement.style.setProperty("--sheet-zoom",String(font/2));
 };
 document.addEventListener("keydown",e=>{
-  if (byId("dialog").open || ["INPUT","TEXTAREA","AUDIO"].includes(e.target.tagName)) return;
+  if (byId("dialog").open || byId("karaokeRoom").open || ["INPUT","TEXTAREA","AUDIO"].includes(e.target.tagName)) return;
   if (document.body.classList.contains("perform")) {
     if (e.key==="Escape") stage(false);
     if (["PageDown","PageUp"].includes(e.key)) {
