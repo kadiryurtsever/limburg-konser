@@ -1777,8 +1777,29 @@
     "ton": "",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "İlkbahara bekle beni demiştin",
+        "Hiç mi orda kış baharı bulmuyor?",
+        "Düşlerin mi yoksa sen mi değiştin?",
+        "Ayrılıktan aşka sıra gelmiyor"
+      ],
+      [
+        "Okyanus mu iki şehrin arası?",
+        "Kaç saatlik yol ki şunun şurası?"
+      ],
+      [
+        "O verdiğin ümitlerin süresi",
+        "Her nedense bitmek nedir bilmiyor"
+      ],
+      [
+        "Gün kavuştu, ikindiye vakit dar",
+        "Bir öpüşten, dokunuştan ne çıkar?",
+        "Güzelliğin aşkın kadar aşikâr;",
+        "Mazeretin bu gerçeği silmiyor"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/okyanus.mp3",
     "eslikAdi": "Karaoke eşliği",
     "referansKayit": "https://www.youtube.com/watch?v=C1XeSFDciNk"
@@ -1789,8 +1810,63 @@
     "ton": "",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Çiçekten harman olmaz",
+        "Yâr derde derman olmaz",
+        "Çiçekten harman olmaz",
+        "Yâr derde derman olmaz"
+      ],
+      [
+        "Darılmış güle bülbül",
+        "Gelip dalına konmaz",
+        "Loy loy diloy loy loy",
+        "Loy loy diloy loy loy"
+      ],
+      [
+        "Darılmış güle bülbül",
+        "Gelip dalına konmaz",
+        "Loy loy diloy loy loy",
+        "Loy loy diloy loy loy"
+      ],
+      [
+        "Çektiğim acı yeter",
+        "Ocakta duman tüter",
+        "Çektiğim acı yeter",
+        "Ocakta duman tüter"
+      ],
+      [
+        "Ellerin derdi varmış",
+        "Benimki daha beter",
+        "Loy loy diloy loy loy",
+        "Loy loy diloy loy loy"
+      ],
+      [
+        "Ellerin derdi vardır",
+        "Benimki daha beter",
+        "Loy loy diloy loy loy",
+        "Loy loy diloy loy loy"
+      ],
+      [
+        "Kalbimde bir yara var",
+        "Mektubum git yâra var",
+        "Kalbimde bir yara var",
+        "Mektubum git yâra var"
+      ],
+      [
+        "Hekim hekim dolaştım",
+        "Ne ilaç ne çara var",
+        "Loy loy diloy loy loy",
+        "Loy loy diloy loy loy"
+      ],
+      [
+        "Hekim hekim dolaştım",
+        "Ne ilaç ne çara var",
+        "Loy loy diloy loy loy",
+        "Loy loy diloy loy loy"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/cicekten-harman-olmaz.mp3",
     "eslikAdi": "Vokali ayrılmış eşlik",
     "referansKayit": "https://www.youtube.com/watch?v=J9Git9l9-18"
@@ -1801,8 +1877,27 @@
     "ton": "",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Topraktan mı sürmüş, sürmüş, candan mı kopmuş?",
+        "Açar yediveren kan çiçekleri",
+        "Türkü mü, şiir mi, ağıt mı yoksa?",
+        "Açar yediveren kan çiçekleri"
+      ],
+      [
+        "Bölük bölük olmuş çaylar, dereler",
+        "Hiçbiri denize varabilmezmiş",
+        "Duvarların dibinde bir yaralı gül",
+        "Gülleri solduran gülebilmezmiş"
+      ],
+      [
+        "Bu şehrin üstünü duman, sis almış",
+        "Tomurcuk çiçekler kana belenmiş",
+        "Dağlar çiçek açmış, usta dert açmış",
+        "Umudun goncası kan çiçekleri"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/kan-cicekleri.mp3",
     "eslikAdi": "Karaoke eşliği",
     "referansKayit": "https://www.youtube.com/watch?v=c6DYqXpBLKM"
@@ -1813,8 +1908,49 @@
     "ton": "",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Sen gülünce güller açar, gülpembe",
+        "Bülbüller seni söyler, biz dinlerdik, gülpembe",
+        "Sen gelince bahar gelir, gülpembe",
+        "Dereler seni çağlar, sevinirdik, gülpembe"
+      ],
+      [
+        "Güz yağmurlarıyla bir gün göçtün gittin",
+        "İnanamadık, gülpembe",
+        "Bizim iller sessiz",
+        "Bizim iller sensiz",
+        "Olamadı, gülpembe"
+      ],
+      [
+        "Dudağımda son bir türkü, gülpembe",
+        "Hâlâ hep seni söyler, seni çağırır, gülpembe"
+      ],
+      [
+        "Güz yağmurlarıyla bir gün göçtün gittin",
+        "İnanamadık, gülpembe",
+        "Bizim iller sessiz",
+        "Bizim iller sensiz",
+        "Olamadı, gülpembe"
+      ],
+      [
+        "Dudağımda son bir türkü, gülpembe",
+        "Hâlâ hep seni söyler, seni çağırır, gülpembe",
+        "Gözlerimde son bir bulut, gülpembe",
+        "Hâlâ hep seni arar, seni bekler, gülpembe"
+      ],
+      [
+        "Dudağımda son bir türkü, gülpembe",
+        "Hâlâ hep seni söyler, seni çağırır, gülpembe",
+        "Gözlerimde son bir bulut, gülpembe",
+        "Hâlâ hep seni arar, seni bekler, gülpembe"
+      ],
+      [
+        "Dudağımda son bir türkü, gülpembe",
+        "Hâlâ hep seni söyler"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/gulpembe.mp3",
     "eslikAdi": "Piyano eşliği",
     "referansKayit": "https://www.youtube.com/watch?v=NGbKJ0mS3bQ"
@@ -1825,8 +1961,57 @@
     "ton": "",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Bir gün dönüp bakınca düşler",
+        "İçmiş olursa yudum yudum yudum yıllarını",
+        "Ağla, ağla Firuze ağla",
+        "Anlat bir zaman ne dayanılmaz güzellikte olduğunu"
+      ],
+      [
+        "Kıskanır rengini baharda yeşiller",
+        "Sevda büyüsü gibisin sen Firuze",
+        "Sen nazlı bir çiçek, bir orman kuytusu",
+        "Üzüm buğusu gibisin sen Firuze"
+      ],
+      [
+        "Kıskanır rengini baharda yeşiller",
+        "Sevda büyüsü gibisin sen Firuze",
+        "Sen nazlı bir çiçek, bir orman kuytusu",
+        "Üzüm buğusu gibisin sen Firuze"
+      ],
+      [
+        "Duru bir su gibi, bazen volkan gibi",
+        "Bazen bir deli rüzgar gibi",
+        "Gözlerinde telaş, yıllar sence yavaş",
+        "Acelen ne bekle Firuze"
+      ],
+      [
+        "Bir gün dönüp bakınca düşler",
+        "İçmiş olursa yudum yudum yudum yıllarını",
+        "Ağla, ağla Firuze ağla",
+        "Anlat bir zaman ne dayanılmaz güzellikte olduğunu"
+      ],
+      [
+        "Acılı bir bakış yerleşirse eğer",
+        "Kirpiğinin ucundan gözbebeğine",
+        "Her şeyin bedeli var, güzelliğinin de",
+        "Bir gün gelir ödenir, öde Firuze"
+      ],
+      [
+        "Acılı bir bakış yerleşirse eğer",
+        "Kirpiğinin ucundan gözbebeğine",
+        "Her şeyin bedeli var, güzelliğinin de",
+        "Bir gün gelir ödenir, öde Firuze"
+      ],
+      [
+        "Duru bir su gibi, bazen volkan gibi",
+        "Bazen bir deli rüzgar gibi",
+        "Gözlerinde telaş, yıllar sence yavaş",
+        "Acelen ne bekle Firuze"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/firuze.mp3",
     "eslikAdi": "Karaoke eşliği",
     "referansKayit": "https://www.youtube.com/watch?v=3bUQNMPos9c"
@@ -1837,8 +2022,40 @@
     "ton": "",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Beni yak kendini yak, her şeyi yak",
+        "Bir kıvılcım yeter, ben hazırım bak",
+        "İster öp, okşa; istersen öldür",
+        "Aşk için ölmeli aşk, o zaman aşk",
+        "Aşk için ölmeli aşk, o zaman aşk"
+      ],
+      [
+        "Seni içime çektim bir nefeste",
+        "Yüreğim tutuklu, göğsüm kafeste",
+        "Yanacağız ikimiz de ateşte",
+        "Bir kıvılcım yeter, hazırım bak",
+        "Aşk için ölmeli aşk, o zaman aşk"
+      ],
+      [
+        "Allah'ım, Allah'ım; ateşlere yürüyorum",
+        "Allah'ım acı ile, aşk ile büyüyorum"
+      ],
+      [
+        "Beni yor hasretinle, sevginle yor",
+        "Sevgisizlik ayrılıktan daha zor",
+        "Dilediğin kadar acıt canımı",
+        "Varlığın da yokluğun da yetmiyor",
+        "Varlığın da yokluğun da yetmiyor"
+      ]
+    ],
+    "bolumBasliklari": {
+      "0": "[Ön Nakarat]",
+      "1": "[Nakarat]",
+      "2": "[Köprü]",
+      "3": "[Bölüm 2]"
+    },
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/beni-yak.mp3",
     "eslikAdi": "Karaoke eşliği",
     "referansKayit": "https://www.youtube.com/watch?v=zWn7HoueR-U"
@@ -1849,8 +2066,59 @@
     "ton": "La diyez minör",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Aklım hiç almıyor nedense",
+        "Her şeyi bir anda silmeni",
+        "Yaşanan onca şeyden sonra",
+        "Öfkeli, insafsız sözleri"
+      ],
+      [
+        "Diyorsun ki gözyaşların faydasız",
+        "Seni zaten hiç sevmedim ki",
+        "Diyorsun ki gözyaşların faydasız",
+        "Seni zaten hiç sevmedim ki"
+      ],
+      [
+        "İnkâr etme yalvarırım",
+        "Sen de sevdin beni bir zamanlar",
+        "İnkâr etme yalvarırım",
+        "Sen de sevdin beni bir zamanlar"
+      ],
+      [
+        "Git diyorsun, nasıl giderim",
+        "Umutlarım ne olacak?",
+        "Acılarım, gözyaşlarım",
+        "Hesabını kim soracak?"
+      ],
+      [
+        "Ardıma bakmadan gitmek zor",
+        "Alışmak zor şeydir nedense",
+        "Yaşamak ya da ölmek aynı",
+        "Yalnızlık, o ayrı işkence"
+      ],
+      [
+        "Diyorsun ki gözyaşların faydasız",
+        "Seni zaten hiç sevmedim ki",
+        "Diyorsun ki gözyaşların faydasız",
+        "Seni zaten hiç sevmedim ki"
+      ],
+      [
+        "İnkâr etme yalvarırım",
+        "Sen de sevdin beni bir zamanlar",
+        "İnkâr etme yalvarırım",
+        "Sen de sevdin beni bir zamanlar"
+      ],
+      [
+        "Git diyorsun, nasıl giderim",
+        "Umutlarım ne olacak?",
+        "Acılarım, gözyaşlarım",
+        "Hesabını kim soracak?",
+        "Acılarım, gözyaşlarım",
+        "Hesabını kim soracak?"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/inkar-etme.mp3",
     "eslikAdi": "Karaoke eşliği",
     "referansKayit": "https://www.youtube.com/watch?v=29pSG11mGI4"
@@ -1861,8 +2129,57 @@
     "ton": "Si minör",
     "makam": "",
     "icraciNotu": "",
-    "sozler": [],
-    "sozDurumu": "Söz bekleniyor",
+    "sozler": [
+      [
+        "Sakın bir söz söyleme",
+        "Yüzüme bakma sakın",
+        "Sesini duyan olur",
+        "Sana göz koyan olur"
+      ],
+      [
+        "Sakın bir söz söyleme",
+        "Yüzüme bakma sakın",
+        "Sesini duyan olur",
+        "Sana göz koyan olur"
+      ],
+      [
+        "Düşmanımdır seni kim",
+        "Bulursa cana yakın",
+        "Anan bile okşasa",
+        "Benim bağrım taş olur"
+      ],
+      [
+        "Düşmanımdır seni kim",
+        "Bulursa cana yakın",
+        "Anan bile okşasa",
+        "Benim bağrım kan olur"
+      ],
+      [
+        "Dilerim tanrıdan ki",
+        "Sana açık kucaklar",
+        "Bir daha kapanmadan",
+        "Kara toprakla dolsun"
+      ],
+      [
+        "Dilerim Allah'ımdan",
+        "Sana açık kucaklar",
+        "Bir daha kapanmadan",
+        "Kara toprakla dolsun"
+      ],
+      [
+        "Anmasınlar adını",
+        "Candan anan dudaklar",
+        "Sana benim gözümle",
+        "Bakan gözler kör olsun"
+      ],
+      [
+        "Anmasınlar adını",
+        "Candan anan dudaklar",
+        "Sana benim gözümle",
+        "Bakan gözler kör olsun"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
     "sesDosyasi": "ses/sakin-bir-soz-soyleme-si-minor.mp3",
     "eslikAdi": "Karaoke eşliği · Si minör",
     "referansKayit": "https://www.youtube.com/watch?v=UouYzOFGMmU"
@@ -1909,7 +2226,7 @@
       ],
       [
         "Yalvarırım mektup yaz beş dakika ayır da",
-        "Su serp yanan bağrıma, sağlığını duyur da",
+        "Su serp yanan bağrıma sağlığını duyur da",
         "Yaban gülü gibisin dağda, kırda, bayırda",
         "Seni dermem imkansız, imkansız, imkansız",
         "Rüyalarım olmasa...",
