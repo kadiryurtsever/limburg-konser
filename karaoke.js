@@ -50,18 +50,21 @@ function createKaraoke() {
     return shared || (draft?.saved && draft.events.length ? draft : published);
   }
   function refreshCard() {
+    const hasLyrics = Boolean(song?.sozler?.some(verse => verse.length));
+    byId("karaokeEdit").textContent = hasLyrics ? "Karaoke edit modu" : "Söz ekle";
     const ready = Boolean(playable()?.events.length);
     byId("karaokeListen").disabled = !ready;
     byId("karaokeState").textContent = shared ? "Paylaşılan karaoke kaydı" :
       draft?.saved && draft.events.length ? "Bu cihazdaki zamanlama hazır" :
       published?.events.length ? "Karaoke hazır" : loadFailed ? "Ortak zamanlama yüklenemedi." :
-      draft?.events.length ? "Bu cihazda düzenleme taslağın var." : "İlk zamanlamayı edit modunda oluştur.";
+      draft?.events.length ? "Bu cihazda düzenleme taslağın var." :
+      hasLyrics ? "İlk zamanlamayı edit modunda oluştur." : "Zamanlama için önce sözleri ekle.";
   }
   async function select(s) {
-    const supported = Boolean(s?.sesDosyasi && s.sozler?.flat().length);
+    const supported = Boolean(s?.sesDosyasi);
     byId("karaokeActions").hidden = !supported;
     if (!supported) { song = null; return; }
-    if (song?.id === s.id && song.sesDosyasi === s.sesDosyasi) { song = s; return; }
+    if (song?.id === s.id && song.sesDosyasi === s.sesDosyasi) { song = s; refreshCard(); return; }
     song = s; published = null; loadFailed = false;
     draft = readDraft(s); shared = sharedSheet(s);
     refreshCard();
@@ -234,7 +237,10 @@ function createKaraoke() {
     refreshCard();
   });
   byId("karaokeClose").onclick = close;
-  byId("karaokeEdit").onclick = () => openMode(true);
+  byId("karaokeEdit").onclick = () => {
+    if (song?.sozler?.some(verse => verse.length)) openMode(true);
+    else byId("edit").click();
+  };
   byId("karaokeListen").onclick = () => openMode(false);
   byId("karaokeFull").onclick = async () => {
     try {

@@ -1770,5 +1770,159 @@
     "sesDosyasi": "ses/ayrilik-0-440.mp3",
     "referansKayit": "https://www.youtube.com/watch?v=ulMIJRv-LaE",
     "eslikAdi": "Gitar eşliği"
+  },
+  {
+    "id": "okyanus",
+    "baslik": "Okyanus",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/okyanus.mp3",
+    "eslikAdi": "Karaoke eşliği",
+    "referansKayit": "https://www.youtube.com/watch?v=C1XeSFDciNk"
+  },
+  {
+    "id": "cicekten-harman-olmaz",
+    "baslik": "Çiçekten Harman Olmaz",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/cicekten-harman-olmaz.mp3",
+    "eslikAdi": "Vokali ayrılmış eşlik",
+    "referansKayit": "https://www.youtube.com/watch?v=J9Git9l9-18"
+  },
+  {
+    "id": "kan-cicekleri",
+    "baslik": "Kan Çiçekleri",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/kan-cicekleri.mp3",
+    "eslikAdi": "Karaoke eşliği",
+    "referansKayit": "https://www.youtube.com/watch?v=c6DYqXpBLKM"
+  },
+  {
+    "id": "gulpembe",
+    "baslik": "Gülpembe",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/gulpembe.mp3",
+    "eslikAdi": "Piyano eşliği",
+    "referansKayit": "https://www.youtube.com/watch?v=NGbKJ0mS3bQ"
+  },
+  {
+    "id": "firuze",
+    "baslik": "Firuze",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/firuze.mp3",
+    "eslikAdi": "Karaoke eşliği",
+    "referansKayit": "https://www.youtube.com/watch?v=3bUQNMPos9c"
+  },
+  {
+    "id": "beni-yak",
+    "baslik": "Beni Yak",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/beni-yak.mp3",
+    "eslikAdi": "Karaoke eşliği",
+    "referansKayit": "https://www.youtube.com/watch?v=zWn7HoueR-U"
+  },
+  {
+    "id": "inkar-etme",
+    "baslik": "İnkâr Etme",
+    "ton": "La diyez minör",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/inkar-etme.mp3",
+    "eslikAdi": "Karaoke eşliği",
+    "referansKayit": "https://www.youtube.com/watch?v=29pSG11mGI4"
+  },
+  {
+    "id": "sakin-bir-soz-soyleme",
+    "baslik": "Sakın Bir Söz Söyleme",
+    "ton": "Si minör",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozDurumu": "Söz bekleniyor",
+    "sesDosyasi": "ses/sakin-bir-soz-soyleme-si-minor.mp3",
+    "eslikAdi": "Karaoke eşliği · Si minör",
+    "referansKayit": "https://www.youtube.com/watch?v=UouYzOFGMmU"
+  },
+  {
+    "id": "imkansiz",
+    "baslik": "İmkânsız",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Yıldızlara baktırdım, fallarda çıkmıyorsun",
+        "Seni görmem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Pencereden bakmıyor, yollara çıkmıyorsun",
+        "Seni görmem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Pencereden bakmıyor, yollara çıkmıyorsun",
+        "Seni görmem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa..."
+      ],
+      [
+        "Yalvarırım mektup yaz, beş dakika ayır da",
+        "Su serp yanan bağrıma, sağlığını duyur da",
+        "Yaban gülü gibisin dağda, kırda, bayırda",
+        "Seni dermem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Yaban gülü gibisin dağda, kırda, bayırda",
+        "Seni dermem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Rüyalarım olmasa..."
+      ],
+      [
+        "Seviyor, özlüyorum seni can pahasına",
+        "Bir fırsat ver n'olursun, n'olursun, n'olursun",
+        "Beni bir daha sına",
+        "Bu aşkı söyleyemem senden bir başkasına",
+        "Seni sormam imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Bu aşkı söyleyemem senden bir başkasına",
+        "Seni sormam imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa..."
+      ],
+      [
+        "Yalvarırım mektup yaz beş dakika ayır da",
+        "Su serp yanan bağrıma, sağlığını duyur da",
+        "Yaban gülü gibisin dağda, kırda, bayırda",
+        "Seni dermem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Yaban gülü gibisin dağda, kırda, bayırda",
+        "Seni dermem imkansız, imkansız, imkansız",
+        "Rüyalarım olmasa...",
+        "Rüyalarım olmasa...",
+        "Rüyalarım olmasa..."
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
+    "sesDosyasi": "ses/imkansiz-arti4.mp3",
+    "eslikAdi": "Karaoke eşliği · +4 yarım ses",
+    "referansKayit": "https://www.youtube.com/watch?v=T-KYNU9wG_A"
   }
 ]
