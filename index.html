@@ -1,0 +1,1812 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172e39">
+  <title>Limburg Konser · Repertuvar</title>
+  <link rel="stylesheet" href="sahne.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="monogram" aria-hidden="true">L</span>Limburg Konser</div>
+    <div class="top-actions"><button id="review">Düzeltme notları</button><button id="add">Şarkı ekle</button></div>
+  </header>
+  <main>
+    <aside id="library">
+      <div class="library-head"><h1>Repertuvar</h1><span id="count"></span></div>
+      <label class="sr" for="find">Şarkı, yorumcu veya kişi ara</label>
+      <input id="find" type="search" placeholder="Şarkı, yorumcu veya kişi ara" autocomplete="off">
+      <div id="filters" aria-label="Repertuvar filtresi"><button data-filter="all" aria-pressed="true">Tümü</button><button data-filter="stage" aria-pressed="false">Sözleri yüklü</button><button data-filter="notes" aria-pressed="false">Düzeltilecek</button></div>
+      <nav id="list" aria-label="Şarkı listesi"></nav>
+    </aside>
+    <section class="reader" aria-label="Seçilen şarkı">
+      <div class="reader-bar"><button id="mobileList">Şarkı listesi</button><span id="position"></span><div><button id="prev">Önceki</button><button id="next">Sonraki</button></div></div>
+      <article id="card">
+        <section id="backingTrack" aria-label="Şarkı eşliği" hidden>
+          <strong id="trackLabel">Şarkı eşliği</strong>
+          <audio id="backingAudio" controls preload="metadata" aria-label="Eşlik kaydı"></audio>
+          <div class="transport">
+            <button type="button" id="rewindTrack" aria-label="10 saniye geri sar">10 sn geri</button>
+            <button type="button" id="stopTrack">Durdur</button>
+            <button type="button" id="forwardTrack" aria-label="10 saniye ileri sar">10 sn ileri</button>
+          </div>
+        </section>
+        <div class="section-label" id="state"></div>
+        <h2 id="title"></h2><p id="version"></p><div id="metadata"></div>
+        <p id="note"></p>
+        <div class="controls"><button id="stage" class="primary">Sahne modu</button><button id="edit">Düzenle</button><button id="flag">Düzeltme notu</button></div>
+        <div id="stageTools" hidden><button id="smaller" aria-label="Yazıyı küçült">A−</button><button id="larger" aria-label="Yazıyı büyüt">A+</button><button id="exit">Sahneden çık</button></div>
+        <div id="lyrics"></div>
+        <div id="sources"></div>
+      </article>
+    </section>
+  </main>
+  <dialog id="dialog"><form id="form"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" type="button" aria-label="Kapat">Kapat</button></div><div id="fields"></div><footer><button id="save" class="primary">Kaydet</button></footer></form></dialog>
+  <p role="status" id="toast" hidden></p>
+  <script type="application/json" id="catalog">[
+  {
+    "id": "iki-keklik",
+    "baslik": "İki Keklik",
+    "ton": "Si",
+    "makam": "Kürdi",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "İki keklik bir kayada ötüyor",
+        "Ötme de keklik derdim bana yetiyor (aman aman yetiyor)",
+        "Annesine kara da haber gidiyor"
+      ],
+      [
+        "Yazması oyalı kondurası boyalı yar benim aman aman yar benim",
+        "Uzun da geceler yar boynuma sar benim aman sar benim"
+      ],
+      [
+        "İki keklik bir derede su içer",
+        "Dertli de keklik dertsizlere dert açar (aman aman dert açar)",
+        "Buna yanık sevda derler tez geçer"
+      ],
+      [
+        "İki keklik bir kayada yaslanır",
+        "Teke de bıçak gümüş kında paslanır (aman aman paslanır)",
+        "Bir gün olur deli de gönül uslanır"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/IKI-KEKLIK-BIR-KAYADA-OTUYOR-1171"
+  },
+  {
+    "id": "aldirma-gonul",
+    "baslik": "Aldırma Gönül",
+    "ton": "Si",
+    "makam": "",
+    "icraciNotu": "",
+    "referansYorumcu": "Edip Akbayram",
+    "referansKayit": "https://www.youtube.com/watch?v=QU1W_LVvKxA",
+    "akisKaynagi": "https://dogruakor.com/repertuar/Edip%2BAkbayram/Ald%C4%B1rma%2BG%C3%B6n%C3%BCl",
+    "sozler": [
+      [
+        "Başın öne eğilmesin",
+        "Aldırma, gönül, aldırma",
+        "Başın öne eğilmesin",
+        "Aldırma, gönül, aldırma",
+        "Ağladığın duyulmasın",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma",
+        "Ağladığın duyulmasın",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma"
+      ],
+      [
+        "Dışar'da deli dalgalar",
+        "Gelip duvarları yalar",
+        "Dışar'da deli dalgalar",
+        "Gelip duvarları yalar",
+        "Seni bu sesler oyalar",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma",
+        "Seni bu sesler oyalar",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma"
+      ],
+      [
+        "Kurşun ata ata biter",
+        "Yollar gide gide biter",
+        "Kurşun ata ata biter",
+        "Yollar gide gide biter",
+        "Mapus yata yata biter",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma",
+        "Mapus yata yata biter",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma"
+      ],
+      [
+        "Dertlerin kalkınca şaha",
+        "Bir sitem yolla Allah'a",
+        "Dertlerin kalkınca şaha",
+        "Bir sitem yolla Allah'a",
+        "Görecek günler var daha",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma",
+        "Görecek günler var daha",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma",
+        "Görecek günler var daha",
+        "Aldırma, gönül, aldırma",
+        "Aldırma, gönül, aldırma",
+        "Gönül, aldırma"
+      ]
+    ],
+    "sozDurumu": "Onaylı sahne metni",
+    "akis": [
+      {
+        "bolum": "Çalgı girişi"
+      },
+      {
+        "kita": 1,
+        "konu": "Başı dik tutma",
+        "girisTekrari": 2,
+        "kapanisTekrari": 2
+      },
+      {
+        "bolum": "Saz arası"
+      },
+      {
+        "kita": 2,
+        "konu": "Dalgalar",
+        "girisTekrari": 2,
+        "kapanisTekrari": 2
+      },
+      {
+        "bolum": "Saz arası"
+      },
+      {
+        "kita": 3,
+        "konu": "Mahpusluk",
+        "girisTekrari": 2,
+        "kapanisTekrari": 2
+      },
+      {
+        "bolum": "Solo"
+      },
+      {
+        "kita": 4,
+        "konu": "Umut",
+        "girisTekrari": 2,
+        "kapanisTekrari": 3
+      },
+      {
+        "bolum": "Çalgı bitişi"
+      }
+    ],
+    "sozKaynagi": "https://www.cifraclub.com/edip-akbayram/aldirma-gonul/",
+    "surum": "Edip Akbayram • Onaylanan kayıt"
+  },
+  {
+    "id": "bahcada-yesil-cinar",
+    "baslik": "Bahçada Yeşil Çınar",
+    "ton": "Mi",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Bahçada yeşil çınar",
+        "Boyun boyuma uyar",
+        "Ben seni gizli sevdim",
+        "Bilmedim âlem duyar"
+      ],
+      [
+        "Aman gülüm nanayı",
+        "Top kâküllüm nanayı",
+        "Nanay kibar yarim naynana naynay"
+      ],
+      [
+        "Bahçalarda gül varı",
+        "Var git ellerin yâri",
+        "Sen bana yâr olmazsın",
+        "Yüzüme gülme bari"
+      ],
+      [
+        "Aman gülüm nanay",
+        "Top kaküllüm nanay",
+        "Nanay kibar yarim naynana naynay"
+      ],
+      [
+        "Baba bugün dağlar yeşil boyandı",
+        "Kim yattı kim uyandı",
+        "Gözlerim ağam kalbime ataş düştü",
+        "İçinde yar da yandı",
+        "Su septim ataş sönsün",
+        "Septiğim su da yandı"
+      ],
+      [
+        "Baba bugün yar dağıdır",
+        "Sinemde yar dağıdır",
+        "Gözlerim ağam başımda gam yuvası",
+        "Dağıtsa yar dağıdır",
+        "Gözlerim ağam kurbanam o zülfüne",
+        "Gün vurur yel dağıdır"
+      ]
+    ],
+    "sozKaynagi": "https://sozmuzik.net/song/yavuz-bingol-bahcada-yesil-cinar",
+    "surum": "Bahçada Yeşil Çınar / Baba Bugün Dağlar Yeşil Boyandı",
+    "sahneNotu": "Taslakta iki geleneksel metin ayrı bölümler halinde. Listedeki “arada baba bugün…” notunun tam geçiş yeri kontrol edilecek.",
+    "atiflar": [
+      {
+        "ad": "Bahçada Yeşil Çınar",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=169759",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      },
+      {
+        "ad": "Baba Bugün Dağlar Yeşil Boyandı",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=175936",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ],
+    "bolumBasliklari": {
+      "0": "Bahçada Yeşil Çınar",
+      "4": "Uzun hava · Baba Bugün Dağlar Yeşil Boyandı"
+    }
+  },
+  {
+    "id": "sevdigim-bir-gun-bana-yar-demedin",
+    "baslik": "Sevdiğim Bir Gün Bana Yâr Demedin",
+    "ton": "Si",
+    "makam": "Uşşak",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Ey sevdiğim bir gün bana",
+        "Yar demedin yar demedin",
+        "Gece gündüz tenhalarda",
+        "Ağlayanım var demedin (yar)"
+      ],
+      [
+        "Seni sevmek suç mu bana",
+        "Ağlıyorum yana yana",
+        "Bir merhem verip yarama",
+        "Sür demedin sür demedin (yar)"
+      ],
+      [
+        "Bir gün bana gül demedin",
+        "Gözyaşını sil demedin",
+        "Bir ömür koştum peşinden",
+        "Gel demedin gel demedin (yar)"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=975",
+    "surum": "Ey Sevdiğim (Yar Demedin) · Yavuz Top",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "ela-gozlum-ben-bu-elden",
+    "baslik": "Ela Gözlüm Ben Bu Elden",
+    "ton": "",
+    "makam": "Girişte Uşşak",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Ela gözlüm ben bu elden gidersem",
+        "Zülfü perişanım kal melûl melûl",
+        "Kerem et aklından çıkarma beni",
+        "Ağla gözyaşını sil melûl melûl"
+      ],
+      [
+        "Elvan çiçekleri takma başına",
+        "Kudret kalemini çekme kaşına",
+        "Beni ağlatırsan doyma yaşıma",
+        "Ağla gözyaşını sil melûl melûl"
+      ],
+      [
+        "Karacoğlan der ki ölüp gidince",
+        "Bende güzel sevdim kendi halimce",
+        "Varıp gurbet ele vasıl olunca",
+        "Dostlardan haberim al melûl melûl"
+      ]
+    ],
+    "sozKaynagi": "https://tr.wikisource.org/wiki/Ela_G%C3%B6zl%C3%BCm_Ben_Bu_Elden_Gidersem",
+    "surum": "Ela Gözlüm Ben Bu Elden Gidersem",
+    "atiflar": [
+      {
+        "ad": "Ela Gözlüm Ben Bu Elden Gidersem",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=173522",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "ah-yalan-dunya",
+    "baslik": "Ah Yalan Dünya",
+    "ton": "Si",
+    "makam": "Kürdi",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Hep sen mi ağladın hep sen mi yandın",
+        "Ben de gülemedim yalan dünyada",
+        "Sen beni gönlünce mutlu mu sandın",
+        "Ömrümü boş yere çalan dünyada"
+      ],
+      [
+        "Ah yalan dünyada yalan dünyada",
+        "Yalandan yüzüme gülen dünyada"
+      ],
+      [
+        "Sen ağladın canım ben ise yandım",
+        "Dünyayı gönlümce olacak sandım",
+        "Boş yere aldandım boşuna kandım",
+        "İrengi gözümde solan dünyada"
+      ],
+      [
+        "Ah yalan dünyada yalan dünyada",
+        "Yalandan yüzüme gülen dünyada"
+      ]
+    ],
+    "sozKaynagi": "https://ebaglama.com/turku/neset-ertas-ah-yalan-dunya/",
+    "surum": "Neşet Ertaş",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "yazimi-kisa-cevirdin",
+    "baslik": "Yazımı Kışa Çevirdin",
+    "ton": "Si",
+    "makam": "Hicaz",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Yazımı kışa çevirdin",
+        "Karlar yağdı başa Leyla'm",
+        "Viran oldu evim yurdum",
+        "Ne söylesem boşa Leyla'm"
+      ],
+      [
+        "Her an gözümde perdesin",
+        "Nere baksam sen ordasın",
+        "Mevlam ayrılık vermesin",
+        "Göğde uçan kuşa Leyla'm"
+      ],
+      [
+        "Yardan ayrı kalmak ölüm",
+        "Söyle ne olacak halim",
+        "Böyle kader böyle zulüm",
+        "Gelir Garip başa Leyla'm"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=1037",
+    "surum": "Leylam",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "uzun-ince-bir-yoldayim",
+    "baslik": "Uzun İnce Bir Yoldayım",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Uzun ince bir yoldayım",
+        "Gidiyorum gündüz gece",
+        "Bilmiyorum ne haldeyim",
+        "Gidiyorum gündüz gece"
+      ],
+      [
+        "Dünyaya geldiğim anda",
+        "Yürüdüm aynı zamanda",
+        "İki kapılı bir handa",
+        "Gidiyorum gündüz gece"
+      ],
+      [
+        "Şaşar Veysel işbu hale",
+        "Gah ağlaya gahi güle",
+        "Yetişmek için menzile",
+        "Gidiyorum gündüz gece"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=989",
+    "surum": "Âşık Veysel",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "ayva-nar-olanda-gel-anam",
+    "baslik": "Ayva Nar Olanda Gel Anam",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Ağlama yâr ağlama (anam)",
+        "Mavi yazma bağlama",
+        "Mavi yazma tez solar (anam)",
+        "Yüreğimi dağlama"
+      ],
+      [
+        "Elmada al olaydın (anam)",
+        "Selvide dal olaydın",
+        "Bana göre yâr mı yok (anam)",
+        "İstedim sen olaydın"
+      ],
+      [
+        "Elma al olanda gel (anam)",
+        "Ayva nar olanda gel",
+        "Hasta düştüm gelmedin (anam)",
+        "Bari can verende gel"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/AGLAMA-YAR-AGLAMA-2171",
+    "surum": "Ağlama Yâr Ağlama",
+    "atiflar": [
+      {
+        "ad": "Ağlama Yâr Ağlama",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=154397",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "sevdan-olmasaydi",
+    "baslik": "Sevdan Olmasaydı",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Sevda olmasaydı aman aman",
+        "Gönüle dolmasaydı",
+        "Dünya neye yarardı",
+        "Güzeli olmasaydı"
+      ],
+      [
+        "O yâr zülfünü tarar aman aman",
+        "Gönül yârini arar",
+        "Bu dünyada sevmeyenler",
+        "Ahrette neye yarar"
+      ],
+      [
+        "Sevda ömür çürüdür aman aman",
+        "Has bahçenin gülüdür",
+        "Sevmeyeni neyleyim",
+        "Sevenim sevgilidir"
+      ],
+      [
+        "Nar danesi danesi aman aman",
+        "Seviyom merdanesi",
+        "Güzellerin içinde",
+        "Sevdiğim bir danesi"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkuyurdu.com/neset-ertas/nar-tanesi-sevda-olmasaydi-2763.html",
+    "surum": "Nar Danesi · Sevda Olmasaydı",
+    "sahneNotu": "Aday eşleşme. Ekrandaki metin anonim “aman aman” sürümü.",
+    "atiflar": [
+      {
+        "ad": "Sevda Olmasaydı Aman Aman",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=142705",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "zahidem",
+    "baslik": "Zahidem",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Zahide kurbanım n'olacak halim",
+        "Gene bir laf duydum kırıldı belim",
+        "Gelenden gidenden haber sorarım",
+        "Zahide'm bu hafta oluyor gelin"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=3345",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "manda-yuva-yapmis-sogut-dalina",
+    "baslik": "Manda Yuva Yapmış Söğüt Dalına",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Sabahleyin erken çifte giderken, aman aman",
+        "Öküzüm torbadan düşmüş, gördün mü? amanın yandım",
+        "Tiridine tiridine, tiridine bandım",
+        "Bedava mı sandın, para vidim aldım.",
+        "Manda yuva yapmış söğüt dalına, aman aman",
+        "Yavrusunu sinek kapmış gördün mü? amanın yandım.",
+        "Tiridine tiridine, tiridine bandım",
+        "Bedava mı sandın, para vidim aldım.",
+        "Aşağıda pınar güzellerin yoludur, aman aman",
+        "Tosya’da kuşağı ince belin gülüdür, amanın yandım.",
+        "Tiridine tiridine, tiridine bandım",
+        "Bedava mı sandın, para vidim aldım"
+      ]
+    ],
+    "sozKaynagi": "https://tr.wikisource.org/wiki/Tiridine_Band%C4%B1m",
+    "surum": "Tiridine Bandım",
+    "atiflar": [
+      {
+        "ad": "Tiridine Bandım",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=138599",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "aynam-dustu-yerlere",
+    "baslik": "Aynam Düştü Yerlere",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozKaynagi": "https://turkuarsivi.com/turku/aynam-dustu-yerlere",
+    "sozGorunumu": "https://turkuler.com/sozler/turku_aynam_dustu_yerlere.html"
+  },
+  {
+    "id": "oynayiver-cekirge",
+    "baslik": "Oynayıver Çekirge",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Çekirgeyi sürüverdim yazıya",
+        "Ot koymadı goyun ile guzuya"
+      ],
+      [
+        "Hoplayıver çekirgem",
+        "Zıplayıver çekirgem",
+        "Haydi de topal çekirgem"
+      ],
+      [
+        "Çekirgeyi sürüverdim bayıra",
+        "Mevlam bizi bu dertlerden kayıra"
+      ],
+      [
+        "Hoplayıver çekirgem",
+        "Zıplayıver çekirgem",
+        "Haydi de topal çekirgem"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=7181",
+    "surum": "Çekirge",
+    "referansKayit": "https://www.youtube.com/watch?v=0TUNYK1lZY0",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "ham-cokelek",
+    "baslik": "Ham Çökelek",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Amaaaan…",
+        "Gır eşşeğe biner de gaş oluktan aşarım",
+        "Yar yaaar…",
+        "Canımı sıkman kötü avratlar",
+        "İkinizi birden boşarım",
+        "Gerali’m heeey hey."
+      ],
+      [
+        "Gel geliverde diz çökerek",
+        "Boğazına dursun ham çökelek"
+      ],
+      [
+        "Amaaaaaan…",
+        "Birine aldık bir edik",
+        "Öteki avrada da alalım dedik",
+        "Yar yaaar…",
+        "İki evlendik de bir bok mu yedik",
+        "Geralim hey hey"
+      ],
+      [
+        "Gel geliver de diz çökerek",
+        "Boğazına dursun ham çökelek",
+        "Amaaaan …",
+        "Birine aldık beş metre astar",
+        "Öteki avrad da durağarmış da bayramlık ister"
+      ],
+      [
+        "Yar yaar…",
+        "Yaaandım iki kel avradın elinden",
+        "İkisinin ölüsünü de birden göster",
+        "Gerali’m heeey hey."
+      ],
+      [
+        "Gel geliver de diz çökerek",
+        "Boğazına dursun ham çökelek"
+      ],
+      [
+        "Yar yaaaar…",
+        "Avradın kötüsü kötüden kötü",
+        "Dolapta kokutmuş 100 dirhem eti",
+        "Başına düşürmüş de sirkeyle biti",
+        "Gerali’m heeey hey…"
+      ],
+      [
+        "Gel geliver de diz çökerek",
+        "Boğazına dursun ham çökelek."
+      ]
+    ],
+    "sozKaynagi": "https://www.karnaval.com/sarkilar/ham-cokelek-51718",
+    "surum": "Geleneksel metin / Atilla Taş yorumu",
+    "sahneNotu": "Sahne metni anonim sürüm. Atilla Taş yorumu ayrı kaynakta.",
+    "atiflar": [
+      {
+        "ad": "Ham Çökelek",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=140968",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "unutursun-mihribanim",
+    "baslik": "Unutursun Mihribanım",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Unutmak kolay mı deme",
+        "Unutursun Mihribanım",
+        "Oğlun kızın olsun hele",
+        "Unutursun Mihribanım"
+      ],
+      [
+        "Hayat (Düzen) böyle bu gemide",
+        "Eskiler yiter yenide",
+        "Beni değil kendini de (sen seni de)",
+        "Unutursun Mihribanım"
+      ],
+      [
+        "Yıllar sinene yaslanır",
+        "Hatıraların paslanır",
+        "Bu deli gönlün uslanır",
+        "Unutursun Mihribanım"
+      ],
+      [
+        "Zaman erir kelep kelep",
+        "Meyve dalda durmuyor (kalmıyor) hep",
+        "Unutturur birçok sebep",
+        "Unutursun Mihribanım"
+      ],
+      [
+        "Gün geçer azalır sevgi",
+        "Değişir her şeyin rengi",
+        "Bugün değil yarın belki",
+        "Unutursun Mihribanım"
+      ],
+      [
+        "Süt emerdin gündüz gece",
+        "Unuttun ya büyüyünce",
+        "Bu iş de tıpkı öylece",
+        "Unutursun Mihribanım"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=980",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "hani-benim-gencligim-nerde",
+    "baslik": "Hani Benim Gençliğim Nerde",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Hani benim sevincim nerde",
+        "Bilyelerim",
+        "Topacım",
+        "Kiraz ağacında yırtılan gömleğim",
+        "Çaldılar çocukluğumu habersiz"
+      ],
+      [
+        "Penceresiz kaldım anne",
+        "Uçurtmam tel örgülere takıldı",
+        "Hani benim gençliğim anne"
+      ],
+      [
+        "Penceresiz kaldım anne",
+        "Uçurtmam tellere takıldı",
+        "Hani benim gençliğim nerde"
+      ],
+      [
+        "Ne varsa buğusu genzi yakan",
+        "Ekmek gibi",
+        "Aşk gibi",
+        "Ah... Ne varsa güzellikten yana",
+        "Bölüştüm",
+        "Büyümüştüm"
+      ],
+      [
+        "Bu ne yaman çelişki anne",
+        "Kurtlar sofrasına düştüm",
+        "Hani benim gençliğim anne"
+      ],
+      [
+        "Bu ne yaman çelişki anne",
+        "Kurtlar sofrasına düştüm",
+        "Hani benim gençliğim nerde"
+      ],
+      [
+        "Hani benim sevincim nerde",
+        "Akvaryumum",
+        "Kanaryam",
+        "Üstüne titrediğim kaktüs çiçeği",
+        "Aldılar kitaplarımı sorgusuz"
+      ],
+      [
+        "Duvarlar konuşmuyor anne",
+        "Açık kalmıyor hiç bir kapı",
+        "Hani benim gençliğim anne"
+      ],
+      [
+        "Duvarlar konuşmuyor anne",
+        "Açık kalmıyor hiç bir kapı",
+        "Hani benim gençliğim nerde"
+      ],
+      [
+        "Yağmurları biriktir anne",
+        "Çağ yangınında tutuştum",
+        "Hani benim gençliğim anne"
+      ]
+    ],
+    "sozKaynagi": "https://www.sozarsivi.com/ahmet-kaya/hani-benim-gencligim-102#lyrics-text",
+    "surum": "Hani Benim Gençliğim · Ahmet Kaya",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "aksam-gunesi",
+    "baslik": "Akşam Güneşi",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Batarken ufuktan bir akşam güneşi",
+        "Bırakıp gitmiştin beni sen, sevgilim",
+        "Yıllar yılı oldu, hâlâ dönmedin geri",
+        "Ne olur, ne olur, ne olur dön bana",
+        "Bak, batıyor yine akşam güneşi, akşam güneşi"
+      ],
+      [
+        "Aşkımı dillerde, gözümü yollarda",
+        "Kimsesiz bıraktın şu gurbet ellerde",
+        "Sanki kara bulut seni saklıyor benden",
+        "Ne olur, ne olur, ne olur dön bana",
+        "Yine gölgelendi akşam güneşi, akşam güneşi"
+      ]
+    ],
+    "sozKaynagi": "https://www.lyrics.com.tr/ferdi-tayfur-aksam-gunesi",
+    "surum": "Ferdi Tayfur",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "cemilem",
+    "baslik": "Cemilem",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Cemile'nin gezdiği dağlar meşeli imanım,",
+        "Haydi üç gün oldu cemilem ben bu derde düşeli."
+      ],
+      [
+        "Haydi de hopbak Cemile'm nasıl nasıl edelim biz bu işe",
+        "Nikahımızı gıysın",
+        "Ünnen gelin Hoca Memiş'e."
+      ],
+      [
+        "Cemile gız ne gezersin hayatta,",
+        "Basma fistan, parlak da babuç ayakda."
+      ],
+      [
+        "Haydi de hopbak cemile'm",
+        "Nasıl nasıl edelim biz bu işe",
+        "Nikahımızı gıysın",
+        "Ünnen gelin Hoca Memiş'e."
+      ],
+      [
+        "Cemile'nin fistanı saman sarısı imanım,",
+        "Haydi gören sancek Cemile'm gız muhtar garısı."
+      ],
+      [
+        "Haydi de hopbak cemile'm",
+        "Nasıl nasıl edelim biz bu işe"
+      ],
+      [
+        "Nikahımızı gıysın",
+        "Ünnen gelin Hoca Memiş'e."
+      ]
+    ],
+    "sozKaynagi": "https://tr.wikisource.org/wiki/Cemile%27nin_Gezdi%C4%9Fi_Da%C4%9Flar_Me%C5%9Feli",
+    "surum": "Cemile’nin Gezdiği Dağlar Meşeli",
+    "sahneNotu": "Denizli sürümü inceleme için seçildi.",
+    "atiflar": [
+      {
+        "ad": "Cemile'nin Gezdiği Dağlar Meşeli",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=171147",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "denizin-dibinde-hatcam",
+    "baslik": "Denizin Dibinde Hatçam",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Denizin dibinde haçcem demirden evler",
+        "Ak gerdanın altında da çiftedir benler",
+        "O gınalı barmaklarda o beyaz eller",
+        "Yolcuyu yolundan eyleyen dilber"
+      ],
+      [
+        "Ovalara duman çökmüş göremedinmi",
+        "A gız gendi saçını öremedinmi",
+        "Dalga dalga dalga dalga dalgalanıyor",
+        "Haççeyi görenler aman sevdalanıyor"
+      ],
+      [
+        "Arvalının önünde de pınarlar harlar",
+        "Haçcem çıkmış pencereye ay gibi parlar",
+        "Ben Haççeyi yitirdim de dumanlı dağlar",
+        "Gözlerimin pınarları durmadan çağlar"
+      ],
+      [
+        "Alçaklara garlar yağmış yükseklere buz",
+        "Gel seninle gezelim ince belli gız",
+        "Onu onu onu onu onu onuna",
+        "Bende yandım haççenin mor fistanına"
+      ],
+      [
+        "Yüce dağ başına haçcem ekin ekilmez",
+        "Yağmur yağmayınca aman kökü sökülmez",
+        "Ellerin köyünde Haçcem gahır çekilmez",
+        "Doldur ağuları içelim Haçcem"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/DENIZIN-DIBINDE-HACCEM-DEMIRDEN-EVLER-1455",
+    "surum": "Denizin Dibinde Haçcem Demirden Evler",
+    "atiflar": [
+      {
+        "ad": "Denizin Dibinde Haçcem Demirden Evler",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=152197",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "su-firatin-suyu-akar",
+    "baslik": "Şu Fırat’ın Suyu Akar",
+    "ton": "Mi",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Şu Fırat’ın suyu akar serindir",
+        "Ölem ölem derdo ölem akar serindir",
+        "Yarimi götürdü (anam) kanlı zalimdir",
+        "Ölem ölem kanlı zalimdir",
+        "Daha gün görmemiş taze gelindir",
+        "Ölem ölem derdo ölem taze gelindir",
+        "Söyletmeyin beni anam yaram derindir",
+        "Ölem ölem yaram derindir nasıl gülem"
+      ],
+      [
+        "Kömürhan köprüsü Harput’a bakar",
+        "Ölem ölem derdo ölem Harput’a bakar",
+        "Körolası zalim fırat ocaklar yıkar",
+        "Ölem ölem ocaklar yıkar nasıl gülem",
+        "Ahbapların gelmiş ağıtlar yakar",
+        "Ölem ölem derdo ölem ağıtlar yakar",
+        "Söyletmeyin beni anam yaram derindir",
+        "Ölem ölem yaram derindir nasıl gülem"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/SU-FIRATIN-SUYU-AKAR-SERINDIR-3898",
+    "surum": "Şu Fırat’ın Suyu Akar Serindir",
+    "sahneNotu": "Bağlantı uzun hava. Görselde uzun havanın adı yazmıyor.",
+    "atiflar": [
+      {
+        "ad": "Şu Fırat’ın Suyu Akar Serindir",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=138843",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "yazin-yagar-kar-basima",
+    "baslik": "Yazın Yağar Kar Başıma",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Felek ne derdin var ise",
+        "Ben varım ya sal başıma",
+        "Bıkmışım senin dünyandan",
+        "Zaten gelir dar başıma"
+      ],
+      [
+        "Bırakmadın benim peşim",
+        "Kurutmadın gözüm yaşın",
+        "Neyinden korkayım kışın",
+        "Yazın yağar kar başıma"
+      ],
+      [
+        "Yanar gönlüm yanar bitmez",
+        "Ocak içte duman tütmez",
+        "Zalim felek sanki yetmez",
+        "Bir de vurur yar başıma"
+      ]
+    ],
+    "sozKaynagi": "https://www.antalyatv.com/ayfer-vardar-yazin-yagar-kar-basima-sozleri",
+    "surum": "Ayfer Vardar",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "benim-hayatim",
+    "baslik": "Benim Hayatım",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozKaynagi": "https://www.lyrics.com.tr/ibrahim-tatlises-benim-hayatim",
+    "surum": "İbrahim Tatlıses (İbo)",
+    "sozGorunumu": "https://www.lyrics.com.tr/ibrahim-tatlises-benim-hayatim#ibrahim-tatlises-benim-hayatim-sozleri"
+  },
+  {
+    "id": "suzan-suzi",
+    "baslik": "Suzan Suzi",
+    "ton": "Mi",
+    "makam": "",
+    "icraciNotu": "Giriş Kadir nakaratta",
+    "sozler": [
+      [
+        "Kırklar dağı'nın yüzü",
+        "Karanlık sardı düzü",
+        "Ben öleydim Suzan-Suzi",
+        "Ziyaret çarptı bizi"
+      ],
+      [
+        "Köprü altı kapkara",
+        "Anne gel beni ara",
+        "Saçlarım kumlara batmış",
+        "Tarak getir de tara"
+      ],
+      [
+        "Köprünün orta gözü",
+        "Sular apardı düzü",
+        "Ben öleydim Suzan-Suzi",
+        "Dicle ayırdı bizi"
+      ]
+    ],
+    "sozKaynagi": "https://tr.wikisource.org/wiki/K%C4%B1rklar_Da%C4%9F%C4%B1n%C4%B1n_D%C3%BCz%C3%BC",
+    "surum": "Kırklar Dağının Düzü",
+    "sahneNotu": "Kişi notu görselde “nakaratta” sözcüğüyle bitiyor.",
+    "atiflar": [
+      {
+        "ad": "Kırklar Dağının Düzü",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=140050",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "karadir-bu-bahtim-kara",
+    "baslik": "Karadır Bu Bahtım Kara",
+    "ton": "Si",
+    "makam": "",
+    "icraciNotu": "Giriş Sadık nakaratta",
+    "sozler": [
+      [
+        "Karadır bu bahtım kara,",
+        "Sözüm kâr etmiyor yâre.",
+        "Yüreğimi yaktın nara,",
+        "Eyvah, eyvah, eyvah, ey!"
+      ],
+      [
+        "Kendim ettim, kendim buldum,",
+        "Gül gibi sararıp soldum.",
+        "Eyvah, eyvah, ey!",
+        "Bilmez yâr, gönlümden bilmez."
+      ],
+      [
+        "Akar gözyaşlarım dinmez,",
+        "Bir kere yüzüme gülmez.",
+        "Eyvah, eyvah, eyvah, ey!",
+        "Kendim ettim, kendim buldum."
+      ],
+      [
+        "Gül gibi sararıp soldum,",
+        "Eyvah, eyvah, ey!",
+        "Söylerim sözüm almıyor,",
+        "O yâr yüzüme gülmüyor."
+      ],
+      [
+        "Garip gönlümü bilmiyor,",
+        "Eyvah, eyvah, eyvah, ey!",
+        "Kendim ettim, kendim buldum,",
+        "Gül gibi sararıp soldum."
+      ],
+      [
+        "Eyvah, eyvah, ey!",
+        "Kendim ettim, kendim buldum,",
+        "Gül gibi sararıp soldum.",
+        "Eyvah, eyvah, ey!"
+      ]
+    ],
+    "sozKaynagi": "https://www.sozarsivi.com/neset-ertas/kendim-ettim-kendim-buldum-1224#lyrics-text",
+    "surum": "Kendim Ettim Kendim Buldum · Neşet Ertaş",
+    "sahneNotu": "Kişi notu görselde “nakaratta” sözcüğüyle bitiyor.",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "sevda-degil",
+    "baslik": "Sevda Değil",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Bir şafaktan bir şafağa",
+        "Bir akşamdan bir akşama",
+        "\"Merhaba\" demeden daha",
+        "Bu gitmeler gitmek değil",
+        "Bir şafaktan bir şafağa",
+        "Bir akşamdan bir akşama",
+        "\"Merhaba\" demeden daha",
+        "Bu gitmeler gitmek değil"
+      ],
+      [
+        "Eğil, salkım, söğüt, eğil",
+        "Bu benimki sevda değil",
+        "Eğil, yağmur, rüzgâr, eğil",
+        "Bu benimki sevda değil",
+        "Eğil, salkım, söğüt, eğil",
+        "Bu benimki sevda değil",
+        "Eğil, yağmur, rüzgâr, eğil",
+        "Bu benimki sevda değil",
+        "Eğil, salkım, söğüt, eğil",
+        "Bu benimki sevda değil"
+      ],
+      [
+        "Eğil, dalga, bükül, demir",
+        "Güzelliğin gerçek değil",
+        "Penceren kör, kapın kitli",
+        "Bu bendeki seyir değil",
+        "Eğil, dalga, bükül, demir",
+        "Güzelliğin gerçek değil",
+        "Penceren kör, kapın kitli",
+        "Bu bendeki seyir değil"
+      ]
+    ],
+    "sozKaynagi": "https://www.zerennet.net/turkuler/sevda-degil",
+    "surum": "Zülfü Livaneli",
+    "bolumBasliklari": {
+      "1": "[Nakarat]"
+    },
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "gunes-topla-benim-icin",
+    "baslik": "Güneş Topla Benim İçin",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Seher yeli çık dağlara",
+        "Güneş topla benim için",
+        "Haber ilet dört diyara canım",
+        "Güneş topla benim için"
+      ],
+      [
+        "Umutların arasından",
+        "Kirpiklerin karasından",
+        "Döşte bıçak yarasından canım",
+        "Güneş topla benim için"
+      ],
+      [
+        "Seher yeli yar gözünden",
+        "Havadaki kuş izinden",
+        "Geceleyin gök yüzünden canım",
+        "Güneş topla benim için"
+      ]
+    ],
+    "sozKaynagi": "https://www.zerennet.net/turkuler/gunes-topla-benim-icin",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "yollar-seni-gide-gide-usandim",
+    "baslik": "Yollar Seni Gide Gide Usandım",
+    "ton": "Re",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [],
+    "sozKaynagi": "https://www.repertukul.com/YOLLAR-SENI-GIDE-GIDE-USANDIM-3021",
+    "sozGorunumu": "https://www.notaarsivleri.com/NotaMuzik/yollar_seni_gide_gide_usandim.pdf#page=2&view=FitH"
+  },
+  {
+    "id": "ne-feryat-edersin-divane-bulbul",
+    "baslik": "Ne Feryat Edersin Divane Bülbül",
+    "ton": "Re",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Ne feryad edersin divane bülbül",
+        "Senin bu feryadın anam gülşene kalsın",
+        "Bu dünyada eremezsen murada",
+        "Huzuru mahşere anam divana kalsın"
+      ],
+      [
+        "Nesin methedeyim bir kaşı kare",
+        "Şu sineme açtı anam onulmaz yâre",
+        "Dünya tabip gelse derdime çare",
+        "Derdimin dermanı anam lokmana kalsın"
+      ],
+      [
+        "Bir can için geçti can-u serinden",
+        "Vucudum kül oldu anam aşk-ı narından",
+        "Emrah buse ister nazlı yârinden",
+        "Bu bayram olmazsa anam kurbana kalsın"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/NE-FERYAD-EDERSIN-DIVANE-BULBUL-1750",
+    "atiflar": [
+      {
+        "ad": "Ne Feryad Edersin Divane Bülbül",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=170702",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "tatli-dillim-neredesin-sen",
+    "baslik": "Tatlı Dillim / Neredesin Sen",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Şu garip halimden bilen şiveli nazlı,",
+        "Gönlüm hep seni arıyor, neredesin sen?",
+        "Tatlı dillim, güler yüzlüm, ey ceylan gözlüm,",
+        "Gönlüm hep seni arıyor, neredesin sen?"
+      ],
+      [
+        "Tatlı dillim, güler yüzlüm, ey ceylan gözlüm,",
+        "Gönlüm hep seni arıyor, neredesin sen?",
+        "Neredesin sen?",
+        "Ben ağlarsam ağlayıp, gülersem gülen."
+      ],
+      [
+        "Bütün dertlerim anlayıp gönlümü bilen,",
+        "Sanki kalbimi bilerek yüzüme gülen,",
+        "Gönlüm hep seni arıyor, neredesin sen?",
+        "Neredesin sen?"
+      ],
+      [
+        "Sanki kalbimi bilerek yüzüme gülen,",
+        "Gönlüm hep seni arıyor, neredesin sen?",
+        "Neredesin sen?",
+        "Sinemde gizli yaramı kimse bilmiyo"
+      ]
+    ],
+    "sozKaynagi": "https://www.sozarsivi.com/neset-ertas/neredesin-sen-1225#lyrics-text",
+    "surum": "Neşet Ertaş",
+    "sahneNotu": "İki adla da söylenen eser. Selda Bağcan’ın Tatlı Dillim yorumu da kaynaklarda.",
+    "referansKayit": "https://www.youtube.com/watch?v=AIG35T0L880",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "selanik-turkusu",
+    "baslik": "Selanik Türküsü",
+    "ton": "Si",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Çalın davulları çaydan aşağı",
+        "Mezarımı kazın bre dostlar belden aşağı",
+        "Koyun sularımı kazan kaynatın",
+        "Aman ölüm zalim ölüm üç gün ara ver",
+        "Al başımdan bu sevdayı götür yare ver"
+      ],
+      [
+        "Selanik içinde selam okunur",
+        "Selamın sevdası bre dostlar cana dokunur",
+        "Gelin olanlara kına yakılır",
+        "Aman ölüm zalim ölüm üç gün ara ver",
+        "Al başımdan bu sevdayı götür yare ver"
+      ],
+      [
+        "Selanik selanik viran olasın",
+        "Taşını toprağını da seller alasın",
+        "Sende benim gibi yarsız kalasın",
+        "Aman ölüm zalim ölüm üç gün ara ver",
+        "Al başımdan bu sevdayı götür yare ver"
+      ]
+    ],
+    "sozKaynagi": "https://tr.wikisource.org/wiki/Selanik_T%C3%BCrk%C3%BCs%C3%BC",
+    "surum": "Çalın Davulları",
+    "sahneNotu": "Bu başlıkla bilinen Çalın Davulları sürümü seçildi.",
+    "atiflar": [
+      {
+        "ad": "Selanik Türküsü",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=140465",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ],
+    "sesDosyasi": "ses/selanik-turkusu-si.mp3",
+    "eslikAdi": "Piyano eşliği · Si",
+    "referansKayit": "https://www.youtube.com/watch?v=FZCos8MmauY"
+  },
+  {
+    "id": "elif-dedim-be-dedim",
+    "baslik": "Elif Dedim Be Dedim",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Elif dedim be dedim (aman)",
+        "Gız ben sana ne dedim",
+        "Guş kanedi galem olsa (aman)",
+        "Ah yazılmaz benim derdim"
+      ],
+      [
+        "Elif'im noktalandı (aman)",
+        "Az derdim çokçalandı",
+        "Yetiş anam yetiş bubam (aman)",
+        "Ah Çeyizim bohçalandı",
+        "(Ah mezerim tahtalandı)"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/ELIF-DEDIM-BE-DEDIM-1210",
+    "surum": "Kütahya",
+    "atiflar": [
+      {
+        "ad": "Elif Dedim Be Dedim",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=173449",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "denizin-dibinde-hatcam-2",
+    "baslik": "Denizin Dibinde Hatçam",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "Sadık pes, Kadir tiz",
+    "sozler": [
+      [
+        "Denizin dibinde haçcem demirden evler",
+        "Ak gerdanın altında da çiftedir benler",
+        "O gınalı barmaklarda o beyaz eller",
+        "Yolcuyu yolundan eyleyen dilber"
+      ],
+      [
+        "Ovalara duman çökmüş göremedinmi",
+        "A gız gendi saçını öremedinmi",
+        "Dalga dalga dalga dalga dalgalanıyor",
+        "Haççeyi görenler aman sevdalanıyor"
+      ],
+      [
+        "Arvalının önünde de pınarlar harlar",
+        "Haçcem çıkmış pencereye ay gibi parlar",
+        "Ben Haççeyi yitirdim de dumanlı dağlar",
+        "Gözlerimin pınarları durmadan çağlar"
+      ],
+      [
+        "Alçaklara garlar yağmış yükseklere buz",
+        "Gel seninle gezelim ince belli gız",
+        "Onu onu onu onu onu onuna",
+        "Bende yandım haççenin mor fistanına"
+      ],
+      [
+        "Yüce dağ başına haçcem ekin ekilmez",
+        "Yağmur yağmayınca aman kökü sökülmez",
+        "Ellerin köyünde Haçcem gahır çekilmez",
+        "Doldur ağuları içelim Haçcem"
+      ]
+    ],
+    "sozKaynagi": "https://www.repertukul.com/DENIZIN-DIBINDE-HACCEM-DEMIRDEN-EVLER-1455",
+    "surum": "Denizin Dibinde Haçcem Demirden Evler",
+    "atiflar": [
+      {
+        "ad": "Denizin Dibinde Haçcem Demirden Evler",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=152197",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "bir-kizil-goncaya-benzer-dudagin",
+    "baslik": "Bir Kızıl Goncaya Benzer Dudağın",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Bir kızıl goncaya benzer dudağın",
+        "Açılan tek gülüsün sen bu bağın"
+      ],
+      [
+        "Bir kızıl goncaya benzer dudağın",
+        "Açılan tek gülüsün sen bu bağın"
+      ],
+      [
+        "Kurulur kalplere sevda otağın",
+        "Kim bilir hangi gönüldür durağın"
+      ],
+      [
+        "Kurulur kalplere sevda otağın",
+        "Kim bilir hangi gönüldür durağın"
+      ],
+      [
+        "Her gören göğsüme taksam seni der",
+        "Kimi ateş gibi yaktın beni der"
+      ],
+      [
+        "Her gören göğsüme taksam seni der",
+        "Kimi ateş gibi yaktın beni der"
+      ],
+      [
+        "Kimi billur bakışından söz eder",
+        "Kim bilir hangi gönüldür durağın"
+      ],
+      [
+        "Kimi billur bakışından söz eder",
+        "Kim bilir hangi gönüldür durağın"
+      ]
+    ],
+    "sozKaynagi": "https://www.lyrics.com.tr/hande-mehan-bir-kizil-goncaya-benzer-dudagin",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "ayrilik-varsa-bahtimizda",
+    "baslik": "Ne Çıkar Bahtımıza",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Ne çıkar bahtımızda ayrılık varsa yarın",
+        "Sanma ki hikâyesi şu titreyen dalların",
+        "Düşen yaprakla biter",
+        "Böyle bir kara sevda, kara toprakla biter."
+      ],
+      [
+        "Ağlama, olma mahzun, gülerek bak yarına",
+        "Sanma ki güzelliğin o ipek saçlarına",
+        "Dökülen akla biter",
+        "Böyle bir kara sevda, kara toprakla biter."
+      ]
+    ],
+    "sozKaynagi": "https://www.notaarsivleri.com/NotaMuzik/ne_cikar_bahtimizda_ayrilik_varsa.pdf",
+    "surum": "Listede önceki adı · Ayrılık Varsa Bahtımızda",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "elbet-bir-gun-bulusacagiz",
+    "baslik": "Elbet Bir Gün Buluşacağız",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Elbet bir gün buluşacağız",
+        "Bu böyle yarım kalmayacak",
+        "İkimizin de saçları ak",
+        "Öyle durup bakışacağız…"
+      ],
+      [
+        "Belki bir deniz kenarında",
+        "El ele mâziyi konuşacağız",
+        "Benim içimde yanan ateş var",
+        "Sevgilim, ne zaman buluşacağız"
+      ]
+    ],
+    "sozKaynagi": "https://www.lyrics.com.tr/zeki-muren-elbet-birgun-bulusacagiz",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "ah-bu-sarkilarin-gozu-kor-olsun",
+    "baslik": "Ah Bu Şarkıların Gözü Kör Olsun",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "öyle dudak büküp hor gözle bakma",
+        "bırak küçük dağlar yerinde dursun",
+        "çoktan unuturdum ben seni çoktan",
+        "ah bu şarkıların gözü kör olsun"
+      ],
+      [
+        "güzelsen güzelsin yok mu benzerin",
+        "goncadır ilk hali bütün güllerin",
+        "aklımda kalmazdı yüzün,ellerin",
+        "ah bu şarkıların gözü kör olsun"
+      ],
+      [
+        "bir gülüşün var ki kaş çatar gibi",
+        "en sıcak sözlerin azarlar gibi",
+        "hiç bağlanır mıydım çocuklar gibi",
+        "ah bu şarkıların gözü kör olsun"
+      ],
+      [
+        "sonunda tuz bastın gönül yarama",
+        "nice dağlar koydun nice arama",
+        "seni terkedip de gitmek var ama",
+        "ah bu şarkıların gözü kör olsun"
+      ]
+    ],
+    "sozKaynagi": "https://muziksozleri.com.tr/emel-sayin-ah-bu-sarkilarin-gozu-kor-olsun-sarki-sozleri-2641-35853",
+    "surum": "Emel Sayın",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "duydum-ki-unutmussun",
+    "baslik": "Duydum ki Unutmuşsun",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Duydum ki unutmussun gözlerimin rengini",
+        "Yazik olmus o gözlerden sana akan yaslara",
+        "Bir zamanlar sevginle ateslenen basimi",
+        "Dizlerinin yerine dayasaydim taslara",
+        "Bir zamanlar sevginle ateslenen basimi",
+        "Dizlerinin yerine dayasaydim taslara"
+      ],
+      [
+        "Hani bendim yedi renk, gök yüzündeki yildizlar",
+        "Hani bendim yedi renk, hani tende can idim",
+        "Hani gündüz hayalin, geceler rüyan idim",
+        "Hani gündüz hayalin, geceler rüyan idim",
+        "Demek ki senin icin, ask bir yalan idi",
+        "Yanarim heder olan o en güzel yillara"
+      ]
+    ],
+    "sozKaynagi": "https://sarkisozleri.sitesi.web.tr/sanat-muzigi/duydum-ki-unutmussun.html",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "bin-cefalar-ceksem-dostum-dostum",
+    "baslik": "Bin Cefalar Çeksem (Dostum Dostum)",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "Sadık solo, Kadir eşlik ediyor",
+    "sozler": [
+      [
+        "Bin cefalar etsen almam üstüme oy",
+        "Gayet şirin geldi dillerin dostum oy",
+        "Varıp yadellere meyil verirsen oy",
+        "Gış ola bağlana yolların dostum dostum"
+      ],
+      [
+        "İlahi onmaya yardan ayıran oy",
+        "Bahçede bülbüller ötüyor uyar oy",
+        "Kula gölge ise allah’a ayan oy",
+        "Senden ayrılalı gülmedim dostum dostum"
+      ],
+      [
+        "Pir Sultan Abdal’ım gülüm dermişler oy",
+        "Bu şirin canıma nasıl kıymışlar oy",
+        "İster isem dünya malın vermişler oy",
+        "Sensiz dünya malı neylerim dostum dostum"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=396",
+    "surum": "Bin Cefalar Etsen Almam Üstüme",
+    "sahneNotu": "Listedeki ilk söz ile kaynak başlığı farklı. Dostum Dostum eşleşmesi incelemeye açık.",
+    "atiflar": [
+      {
+        "ad": "Bin Cefalar Etsen Almam Üstüme",
+        "url": "https://tr.wikisource.org/w/index.php?oldid=169231",
+        "lisans": "CC BY-SA 4.0",
+        "katki": "Vikikaynak katkıda bulunanları",
+        "lisansUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.tr"
+      }
+    ]
+  },
+  {
+    "id": "hatiran-yeter",
+    "baslik": "Hatıran Yeter",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "Kadir",
+    "sozler": [
+      [
+        "Senden bir hatıra bana bu şarkı",
+        "Bir gün gitsen bile hatıran yeter",
+        "Unutmak mümkün mü böyle bir aşkı?",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter, hatıran yeter",
+        "Senden bir hatıra bana bu şarkı",
+        "Bir gün gitsen bile hatıran yeter",
+        "Unutmak mümkün mü böyle bir aşkı?",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter, hatıran yeter",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter"
+      ],
+      [
+        "Bir yanda yaşanan o güzel günler",
+        "Bir yanda anılar, bir yanda dünler",
+        "Seni yaşatacak neler var neler",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter, hatıran yeter",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter"
+      ],
+      [
+        "Bilinmez neleri getirir zaman",
+        "Bilinmez neleri bitirir zaman",
+        "Aşk bir hatıradır maziden kalan",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter, hatıran yeter",
+        "Bilinmez neleri getirir zaman",
+        "Bilinmez neleri bitirir zaman",
+        "Aşk bir hatıradır maziden kalan",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter, hatıran yeter",
+        "Bir gün gitsen bile hatıran yeter, hatıran yeter"
+      ]
+    ],
+    "sozKaynagi": "https://lyricstranslate.com/tr/ferdi-tayfur-hat%C4%B1ran-yeter-lyrics.html",
+    "surum": "Ferdi Tayfur",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "gulum-benim",
+    "baslik": "Gülüm Benim",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Kalbimdeki tatlı sızı",
+        "Sensin bu gönlümün yazı",
+        "Bakışların öyle güzel",
+        "Öldürüyor beni nazın",
+        "Ufkumdaki çiçek gibi",
+        "İçimdeki nefes gibi",
+        "Ne bir heves ne bir tutku",
+        "Kara sevda benimkisi"
+      ],
+      [
+        "Gülüm benim gülüm benim",
+        "Derdim aşkım canım benim",
+        "Ayırmasın tanrim bizi",
+        "budur inan tek dileğim"
+      ],
+      [
+        "bir yürürse bahar yürür",
+        "çiçek yürür peşin sıra",
+        "gülüşlerin öyle güzel",
+        "öldürüyor beni nazın",
+        "Karda açan çiçek gibi",
+        "Çölde yağan yağmur gibi",
+        "Ne bir heves ne bir tutku",
+        "Kara sevda benimkisi"
+      ],
+      [
+        "Gülüm benim gülüm benim",
+        "Derdim aşkım canım benim",
+        "Ayırmasın tanrim bizi",
+        "budur inan tek dileğim"
+      ]
+    ],
+    "sozKaynagi": "https://lyricstranslate.com/tr/ibrahim-tatlises-gulum-benim-lyrics.html",
+    "surum": "İbrahim Tatlıses",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "uyan-sunam-uyan",
+    "baslik": "Uyan Sunam Uyan",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Şafak söktü gine (yine) sunam uyanmaz",
+        "Hasret çeken gönül derde dayanmaz",
+        "Çağırırım sunam sesim duyulmaz",
+        "Uyan sunam uyan derin uykudan"
+      ],
+      [
+        "Çektiğim gönül elinden",
+        "Usandım gurbet elinden",
+        "Hiç kimse bilmez halinden",
+        "Uyan sunam uyan derin uykudan"
+      ],
+      [
+        "Bunca diyar gezdim gözlerin için",
+        "(Bunca diyar gezdim yar senin için)",
+        "Niye (Neden) küstün bana el sözü için",
+        "Dilerim Allah'tan sızlasın için",
+        "Uyan sunam uyan derin uykudan"
+      ],
+      [
+        "Çektiğim gönül elinden",
+        "Usandım gurbet elinden",
+        "Hiç kimse bilmez halinden",
+        "Uyan sunam uyan derin uykudan"
+      ]
+    ],
+    "sozKaynagi": "https://www.turkudostlari.net/soz.asp?turku=1237",
+    "surum": "Şafak Söktü Gine Sunam Uyanmaz",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "gonul",
+    "baslik": "Gönül",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Bunca yıl herkesten kaçtın",
+        "En sonunda buldun sandın",
+        "Ansızın içini açtın",
+        "\"Yapma\" dedim yaptın gönül"
+      ],
+      [
+        "Gözleri senden uzaktı",
+        "Fark edilmez bir tuzaktı",
+        "Sana böylesi yasaktı",
+        "\"Yapma\" dedim yaptın gönül"
+      ],
+      [
+        "O bir yolcu sen bir hancı",
+        "Gördüğün en son yalancı",
+        "İçindeki derin sancı",
+        "\"Gitmez\" dedim kaldı gönül"
+      ],
+      [
+        "Sen istedin, ben dinledim",
+        "\"Senden ayrı olmaz\" dedim",
+        "En sonunda ben de sevdim",
+        "Şimdi beni kurtar gönül"
+      ],
+      [
+        "Gözlerin bakar da görmez",
+        "Ellerin tutar da bilmez",
+        "Gece gündüz fark edilmez",
+        "Demedim mi sana gönül?"
+      ],
+      [
+        "Sabahın tam üçündesin",
+        "Dertlerin en gücündesin",
+        "Hala onun peşindesin",
+        "\"Gitme\" dedim gittin gönül"
+      ],
+      [
+        "Böylesi sevdiğin için",
+        "Bir kördüğüm oldu için",
+        "Ağlıyorsun için için",
+        "Demedim mi sana gönül?"
+      ],
+      [
+        "Sen istedin ben dinledim",
+        "\"Senden ayrı olmaz\" dedim",
+        "En sonunda ben de sevdim",
+        "Şimdi beni kurtar gönül"
+      ],
+      [
+        "Böylesi sevdiğin için",
+        "Bir kördüğüm oldu için",
+        "Ağlıyorsun için için",
+        "Demedim mi sana gönül?"
+      ],
+      [
+        "Sen istedin ben dinledim",
+        "\"Senden ayrı olmaz\" dedim",
+        "En sonunda ben de sevdim",
+        "Şimdi beni kurtar gönül"
+      ],
+      [
+        "O bir yolcu sen bir hancı",
+        "Gördüğün en son yalancı",
+        "İçindeki derin sancı",
+        "\"Gitmez\" dedim kaldı gönül"
+      ],
+      [
+        "Sen istedin ben dinledim",
+        "\"Senden ayrı olmaz\" dedim",
+        "En sonunda ben de sevdim",
+        "Şimdi beni kurtar gönül"
+      ]
+    ],
+    "sozKaynagi": "https://lyricstranslate.com/tr/fikret-k%C4%B1z%C4%B1lok-g%C3%B6n%C3%BCl-lyrics.html",
+    "surum": "Fikret Kızılok",
+    "sozDurumu": "Onaylı sahne metni"
+  },
+  {
+    "id": "ayrilik-azeri",
+    "baslik": "Ayrılık (Azeri)",
+    "ton": "",
+    "makam": "",
+    "icraciNotu": "",
+    "sozler": [
+      [
+        "Fikrimden geceler yatabilmirem",
+        "Bu fikri başımdan atabilmirem",
+        "Neyleyim ki sene çatabilmirem",
+        "Neyleyim ki sene çatabilmirem"
+      ],
+      [
+        "Ayrılık ayrılık, aman ayrılık",
+        "Her bir dertten ala yaman ayrılık"
+      ],
+      [
+        "Uzundur hicrinle kara geceler",
+        "Bilmirem men kendim hara geceler",
+        "Bir oktur kalbime yara geceler",
+        "Bir oktur kalbime yara geceler"
+      ],
+      [
+        "Ayrılık ayrılık, aman ayrılık",
+        "Her bir dertten ala yaman ayrılık"
+      ],
+      [
+        "Ayrılık ayrılık, aman ayrılık",
+        "Her bir dertten ala yaman ayrılık"
+      ]
+    ],
+    "sozKaynagi": "https://azeri.org/Azeri/az_latin/latin_music/salimi_ali/ayrilig_az/ayrilig_azeri.pdf",
+    "surum": "Ayrılıq",
+    "sahneNotu": "Kaynak metin Azerbaycan Türkçesiyle.",
+    "sozDurumu": "Onaylı sahne metni",
+    "sesDosyasi": "ses/ayrilik-0-440.mp3",
+    "referansKayit": "https://www.youtube.com/watch?v=ulMIJRv-LaE",
+    "eslikAdi": "Gitar eşliği"
+  }
+]
+</script>
+  <script src="repertuvar.js"></script>
+</body>
+</html>
