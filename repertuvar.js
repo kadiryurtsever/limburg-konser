@@ -142,6 +142,7 @@ function draw() {
   const sources=byId("sources"); sources.replaceChildren();
   if (s.sozKaynagi) sources.append(link(s.id==="ham-cokelek"?"Atilla Taş yorumunun sözleri":"Söz kaynağı",s.sozKaynagi));
   if (s.referansKayit) sources.append(link("Referans kaydı",s.referansKayit));
+  if (s.eslikKaynagi) sources.append(link("Karaoke kaynağı",s.eslikKaynagi));
   if (s.akisKaynagi) sources.append(link("Tekrar düzeni",s.akisKaynagi));
   for (const credit of s.atiflar || []) {
     const p=make("p",undefined,"minor");
