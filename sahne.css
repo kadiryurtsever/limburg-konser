@@ -87,8 +87,9 @@ body.perform .stanza{font-size:var(--size);line-height:1.45;margin-bottom:1.3em}
 #karaokeRoom.playing .karaoke-layout{height:100%}
 .playing .karaoke-bar,.playing .karaoke-desk{background:#102831;border-color:#26434b}
 .playing .karaoke-bar small{color:#a7d6ca}
-#karaokeScreen{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:clamp(1rem,4vw,4rem);gap:clamp(.65rem,3vh,2.4rem);overflow:auto}
-#karaokeNow{font-size:clamp(2rem,min(6.7vw,12vh),7rem);font-weight:700;line-height:1.15;text-wrap:balance;overflow-wrap:anywhere}
+#karaokeScreen{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:clamp(1rem,4vw,4rem);gap:clamp(.65rem,3vh,2.4rem);overflow:auto;overflow-anchor:none}
+#karaokeNow,#karaokeLeaving{font-size:clamp(2rem,min(6.7vw,12vh),7rem);font-weight:700;line-height:1.15;text-wrap:balance;overflow-wrap:anywhere}
+#karaokeLeaving{position:absolute;left:50%;translate:-50% 0;opacity:0;pointer-events:none}
 #karaokeNext{font-size:clamp(1.15rem,min(3.3vw,6vh),3.7rem);line-height:1.25;color:#a6c8c0;text-wrap:balance}
 @media(max-width:700px){#karaokeRoom{border:0;border-radius:0;margin:0;width:100vw}.karaoke-layout{height:100dvh}.karaoke-bar,.karaoke-desk{padding:.55rem .75rem}.karaoke-desk{padding-bottom:max(.55rem,env(safe-area-inset-bottom))}}
 @media(max-height:500px){#karaokeRoom:has(#karaokePublish:not([hidden])) .karaoke-desk{max-height:55dvh;overflow:auto}}

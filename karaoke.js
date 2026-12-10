@@ -159,16 +159,54 @@ function createKaraoke() {
     draft.events.push({ms:Math.round(audio.currentTime * 1000),line,text:rows[line]});
     changed();
   }
-  function renderScreen() {
+  const screen = byId("karaokeScreen");
+  const nowLine = byId("karaokeNow");
+  const nextLine = byId("karaokeNext");
+  const leavingLine = byId("karaokeLeaving");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+
+  function stopRoll() {
+    for (const effect of screen.getAnimations({subtree:true})) effect.cancel();
+    leavingLine.textContent = "";
+    leavingLine.hidden = true;
+  }
+  function renderScreen(event) {
     if (mode !== "play") return;
     const ms = audio.currentTime * 1000;
     let i = timeline.length - 1;
     while (i >= 0 && timeline[i].ms > ms) i--;
     const key = audio.ended ? "end" : i;
-    if (key === currentIndex) return;
+    const seeking = audio.seeking || event?.type === "seeking" || event?.type === "seeked";
+    if (key === currentIndex) {
+      if (seeking) stopRoll();
+      return;
+    }
+    const roll = typeof currentIndex === "number" && key === currentIndex + 1 &&
+      !seeking && !audio.paused && !reducedMotion.matches;
+    stopRoll();
+    if (roll) {
+      const old = nowLine.getBoundingClientRect();
+      leavingLine.style.top = (old.top - screen.getBoundingClientRect().top + screen.scrollTop) + "px";
+      leavingLine.style.width = old.width + "px";
+      leavingLine.textContent = nowLine.textContent;
+    }
+    const preview = roll && nextLine.getBoundingClientRect();
     currentIndex = key;
-    byId("karaokeNow").textContent = audio.ended ? "Şarkı bitti" : i < 0 ? "Müzik girişi" : timeline[i].text;
-    byId("karaokeNext").textContent = audio.ended ? "" : timeline[i + 1]?.text || "";
+    nowLine.textContent = audio.ended ? "Şarkı bitti" : i < 0 ? "Müzik girişi" : timeline[i].text;
+    nextLine.textContent = audio.ended ? "" : timeline[i + 1]?.text || "";
+    if (!roll) return;
+
+    // Start the active line at the preview's former center, including wrapped lines.
+    const activeBox = nowLine.getBoundingClientRect();
+    const rise = Math.max(0,preview.top + preview.height/2 - activeBox.top - activeBox.height/2);
+    const scale = parseFloat(getComputedStyle(nextLine).fontSize) / parseFloat(getComputedStyle(nowLine).fontSize);
+    const remaining = ((timeline[i + 1]?.ms ?? Infinity) - ms) / audio.playbackRate;
+    const timing = {duration:Math.min(460,remaining),easing:"cubic-bezier(.22,.68,.23,1)"};
+    leavingLine.hidden = false;
+    leavingLine.animate([{opacity:1,transform:"translateY(0)"},{opacity:0,transform:"translateY(-" + rise + "px)"}],timing);
+    nowLine.animate([{transform:"translateY(" + rise + "px) scale(" + scale + ")",color:getComputedStyle(nextLine).color},
+      {transform:"none",color:getComputedStyle(nowLine).color}],timing);
+    nextLine.animate([{opacity:0,transform:"translateY(90%)"},{opacity:1,transform:"none"}],timing);
   }
   let animation;
   function animate() {
@@ -178,7 +216,7 @@ function createKaraoke() {
     if (!audio.paused) animation = requestAnimationFrame(animate);
   }
   audio.addEventListener("playing",animate);
-  for (const event of ["timeupdate","seeked","pause","ended"]) audio.addEventListener(event,renderScreen);
+  for (const event of ["timeupdate","seeking","seeked","pause","ended"]) audio.addEventListener(event,renderScreen);
   audio.addEventListener("ended",() => {
     if (mode === "edit") message.textContent = "Şarkı bitti. Zamanlamayı kaydedebilirsin.";
   });
@@ -188,6 +226,7 @@ function createKaraoke() {
   }
   room.addEventListener("cancel",e => { if (busy) e.preventDefault(); });
   room.addEventListener("close",() => {
+    stopRoll();
     mode = null; audio.pause(); audio.removeAttribute("src"); audio.load();
     cancelAnimationFrame(animation);
     byId("karaokeToken").value = "";

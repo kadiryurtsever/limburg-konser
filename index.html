@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#172e39">
   <title>Limburg Konser · Repertuvar</title>
-  <link rel="stylesheet" href="sahne.css?v=karaoke1">
+  <link rel="stylesheet" href="sahne.css?v=karaoke2">
 </head>
 <body>
   <header class="top">
@@ -56,7 +56,7 @@
         <div class="transport"><button id="karaokeFull" hidden>Tam ekran</button><button id="karaokeClose">Çık</button></div>
       </header>
       <div id="karaokeLines" aria-label="Zamanlanacak sözler" hidden></div>
-      <div id="karaokeScreen" hidden><div id="karaokeNow"></div><div id="karaokeNext"></div></div>
+      <div id="karaokeScreen" hidden><div id="karaokeLeaving" aria-hidden="true"></div><div id="karaokeNow"></div><div id="karaokeNext"></div></div>
       <div class="karaoke-desk">
         <audio id="karaokeAudio" aria-label="Karaoke kaydı" controls preload="metadata"></audio>
         <div id="karaokeTools" hidden>
@@ -1848,7 +1848,7 @@
   }
 ]
 </script>
-  <script src="karaoke.js"></script>
+  <script src="karaoke.js?v=karaoke2"></script>
   <script src="repertuvar.js?v=karaoke1"></script>
 </body>
 </html>
